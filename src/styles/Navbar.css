@@ -1,0 +1,57 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: white;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  height: 40px;
+}
+
+.project-name {
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 500;
+  color: #333;
+}
+
+.navbar-menu {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-menu li a {
+  text-decoration: none;
+  color: #111;
+  font-size: 12px;
+  letter-spacing: 2px;
+  position: relative;
+}
+
+.navbar-menu li a.active,
+.navbar-menu li a:hover {
+  font-weight: 600;
+}
+
+.navbar-menu li a.active::after,
+.navbar-menu li a:hover::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 1px;
+  background: #111;
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+}

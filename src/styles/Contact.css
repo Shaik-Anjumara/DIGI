@@ -1,0 +1,77 @@
+ .contact-container {
+  padding: 50px;
+  background-color: #fff;
+}
+
+.contact-wrapper {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.contact-info {
+  flex: 1;
+  min-width: 300px;
+}
+
+.contact-title {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.contact-title .light {
+  color: #999;
+  font-weight: 300;
+}
+
+.contact-title .bold {
+  font-weight: 700;
+  color: #000;
+}
+
+.company-name {
+  font-weight: bold;
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.address {
+  margin-bottom: 15px;
+}
+
+.phone {
+  font-weight: bold;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.email {
+  margin-bottom: 20px;
+}
+
+.contact-btn {
+  background-color: #000;
+  color: #fff;
+  padding: 12px 30px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.contact-btn:hover {
+  background-color: #333;
+}
+
+.contact-map {
+  flex: 1;
+  min-width: 300px;
+}
+
+.contact-map img {
+  width: 100%;
+  height: auto;
+  border: none;
+}

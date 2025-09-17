@@ -1,0 +1,25 @@
+ .certifications-section {
+  padding: 50px 40px;
+}
+
+.certifications-heading {
+  text-align: left;      
+  font-size: 3rem;
+  font-weight: bold;
+  line-height: 1.6; /* space between lines */
+}
+
+.company {
+  color: #888888; /* light black / gray */
+}
+
+.certificates {
+  color: #000000; /* solid black */
+}
+.certifications-heading {
+  text-align: left;      
+  font-size: 3rem;
+  font-weight: bold;
+  line-height: 1.6;
+  margin-bottom: 200px; /* creates space between heading and footer */
+}
