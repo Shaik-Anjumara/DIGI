@@ -1,0 +1,35 @@
+{
+  "files": {
+    "main.css": "/DIGI/static/css/main.c4854fcd.css",
+    "main.js": "/DIGI/static/js/main.7a6d6f27.js",
+    "static/js/453.ddb07e50.chunk.js": "/DIGI/static/js/453.ddb07e50.chunk.js",
+    "static/media/map.png": "/DIGI/static/media/map.773d482177d13f6340ce.png",
+    "static/media/projects.png": "/DIGI/static/media/projects.3b4d84829a5327701130.png",
+    "static/media/project2.png": "/DIGI/static/media/project2.dcfc9a91e196ab63a6a2.png",
+    "static/media/building.png": "/DIGI/static/media/building.71c3f6eeeb7df4248637.png",
+    "static/media/about2.png": "/DIGI/static/media/about2.2b34b4fd0ce4ce01feeb.png",
+    "static/media/project1.png": "/DIGI/static/media/project1.1e1062a602fbb10f0dc6.png",
+    "static/media/img3.png": "/DIGI/static/media/img3.1eb093a87adc72518691.png",
+    "static/media/img7.png": "/DIGI/static/media/img7.5f7036077ace21a624e2.png",
+    "static/media/about1.png": "/DIGI/static/media/about1.89a49e7bc9d3a77f735f.png",
+    "static/media/img6.png": "/DIGI/static/media/img6.f2506a79f4ecb6fa9763.png",
+    "static/media/img5.png": "/DIGI/static/media/img5.0a5f8c03bd26adf3bbad.png",
+    "static/media/project3.png": "/DIGI/static/media/project3.3e5d2623543901875d98.png",
+    "static/media/img9.png": "/DIGI/static/media/img9.b0601dab0d7db43a7796.png",
+    "static/media/img8.png": "/DIGI/static/media/img8.e800b7d1b90142408959.png",
+    "static/media/contactform.png": "/DIGI/static/media/contactform.a0e1c4fa50391543961f.png",
+    "static/media/img10.png": "/DIGI/static/media/img10.c19fb8ed36efa05fe837.png",
+    "static/media/img2.png": "/DIGI/static/media/img2.4933901ab98777c182b8.png",
+    "static/media/img4.png": "/DIGI/static/media/img4.3d61d2a98827aa8d1101.png",
+    "static/media/about3.png": "/DIGI/static/media/about3.444cdbeb29ef0336b26d.png",
+    "static/media/landing.png": "/DIGI/static/media/landing.4e5485859a31c3201402.png",
+    "index.html": "/DIGI/index.html",
+    "main.c4854fcd.css.map": "/DIGI/static/css/main.c4854fcd.css.map",
+    "main.7a6d6f27.js.map": "/DIGI/static/js/main.7a6d6f27.js.map",
+    "453.ddb07e50.chunk.js.map": "/DIGI/static/js/453.ddb07e50.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c4854fcd.css",
+    "static/js/main.7a6d6f27.js"
+  ]
+}
